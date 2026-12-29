@@ -1,0 +1,242 @@
+
+<header class="band" id="band">
+  <div class="band-in">
+    <div class="wordmark">War&thinsp;<span>Room</span></div>
+
+    <div class="tk-sep hide-sm"></div>
+    <div class="tk">
+      <span class="eyebrow">Pick</span>
+      <span class="tk-val" id="tkPick">1</span>
+      <span class="eyebrow">Rd</span>
+      <span class="tk-val" id="tkRound">1</span>
+    </div>
+
+    <div id="tkClock" class="onclock"><i class="dot"></i><span id="tkClockText">Team 1</span></div>
+
+    <div class="tk-sep hide-sm"></div>
+    <div class="tk hide-sm">
+      <span class="eyebrow">Your next</span>
+      <span class="tk-val" id="tkNext">#1</span>
+      <span class="eyebrow" id="tkWait">now</span>
+    </div>
+
+    <div class="rail hide-sm" id="rail" aria-hidden="true"></div>
+
+    <div class="tk-spacer"></div>
+    <div class="pips" id="pips"></div>
+
+    <!-- Marks drawn to this page's geometry: butt caps, square joins, a
+         1.6px stroke. Not the 2px-round house style every generator
+         ships with. -->
+    <button class="icon-btn" id="btnHelp" title="How to read this board" aria-label="How to read this board">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.2" y="2.2" width="15.6" height="15.6"/><path d="M7.4 7.3a2.6 2.6 0 0 1 5.2.5c0 1.7-2.6 2.1-2.6 3.6"/><path d="M10 14.3h.01" stroke-width="2.2"/></svg>
+    </button>
+    <button class="icon-btn" id="btnSetup" title="League settings" aria-label="League settings">
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 5.5h16M2 10h16M2 14.5h16"/><rect x="5" y="3.6" width="3.8" height="3.8" fill="var(--band)"/><rect x="11.2" y="8.1" width="3.8" height="3.8" fill="var(--band)"/><rect x="6.6" y="12.6" width="3.8" height="3.8" fill="var(--band)"/></svg>
+    </button>
+  </div>
+</header>
+
+<main class="shell">
+  <div class="cols">
+
+    <!-- ======================= BOARD ======================= -->
+    <div class="board-pane">
+      <section class="sheet">
+        <div class="toolbar">
+          <div class="search">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="9" r="5.6"/><path d="m16.6 16.6-3.5-3.5"/></svg>
+            <input id="q" type="search" placeholder="Find a player" autocomplete="off" spellcheck="false" aria-label="Search players">
+          </div>
+          <div class="seg" id="posFilter" role="group" aria-label="Filter by position"></div>
+          <select class="sortsel" id="team" aria-label="Filter by team">
+            <option value="ALL">All teams</option>
+          </select>
+          <select class="sortsel" id="sort" aria-label="Sort board by">
+            <option value="board">Board order</option>
+            <option value="proj">By projected points</option>
+            <option value="adp">By where he usually goes</option>
+            <option value="steal">By who the room takes latest</option>
+          </select>
+          <button class="btn sm" id="btnHideGone" aria-pressed="false">Hide drafted</button>
+        </div>
+        <div id="board"></div>
+        <div class="noresults" id="boardEmpty" hidden>Nobody matches that. Try a shorter search.</div>
+        <div class="board-foot">
+          <button class="btn sm" id="btnMore">Show 60 more</button>
+          <button class="btn sm" id="btnCustom">Add a kicker, defense, or someone missing</button>
+        </div>
+      </section>
+
+      <p class="footnote" id="foot"></p>
+    </div>
+
+    <!-- ======================== RAIL ======================== -->
+    <div class="rail-pane">
+      <section class="plinth" id="callCard">
+        <div class="plinth-hd"><h2 class="masthead">The Call</h2><span class="hint" id="callHint"></span></div>
+        <div class="call" id="call"></div>
+      </section>
+
+      <section class="sec" id="waitCard">
+        <div class="sec-hd"><h2 class="masthead">Cost of Waiting</h2><span class="hint" id="waitHint"></span></div>
+        <div id="wait"></div>
+      </section>
+
+      <section class="sec" id="rosterCard">
+        <div class="sec-hd"><h2 class="masthead">Your Team</h2><span class="hint" id="rosterHint"></span></div>
+        <div class="slots" id="slots"></div>
+        <div class="total"><span class="eyebrow">Board value</span><b id="portVor">+0</b></div>
+        <div class="roster-acts">
+          <button class="btn sm" id="btnUndo">Undo last pick</button>
+          <button class="btn sm danger" id="btnReset">Start over</button>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<nav class="tabs" id="tabs" role="group" aria-label="Sections">
+  <button data-tab="board" aria-pressed="true">Board</button>
+  <button data-tab="call" aria-pressed="false">The Call</button>
+  <button data-tab="roster" aria-pressed="false">My Team</button>
+</nav>
+
+<div class="toast" id="toast" hidden><span id="toastText"></span><button id="toastUndo">Undo</button></div>
+
+<!-- ======================== SETUP ======================== -->
+<div class="scrim" id="setupScrim" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="setupTitle">
+    <div class="modal-hd"><h2 id="setupTitle">Your League</h2></div>
+    <div class="modal-bd">
+      <p class="prose" id="setupIntro">Two minutes now and the board does the rest. Everything here can be changed mid-draft.</p>
+      <div class="grid2">
+        <div class="field">
+          <label for="fTeams">Teams in the league</label>
+          <select id="fTeams"></select>
+        </div>
+        <div class="field">
+          <label for="fSlot">Your draft position</label>
+          <input id="fSlot" type="number" min="1" max="20" step="1" value="1">
+          <span class="note" id="slotNote">First overall.</span>
+        </div>
+      </div>
+      <div class="field">
+        <label for="fRounds">Rounds</label>
+        <input id="fRounds" type="number" min="1" max="30" step="1" value="15">
+      </div>
+      <div class="field">
+        <label>Starting lineup — how many of each you must start each week</label>
+        <div class="slotgrid" id="starterGrid"></div>
+      </div>
+      <p class="prose" style="font-size:12.5px">
+        The projections are PPR (1 point per catch) and were blended against ESPN's 2026 average draft position.
+        Half-PPR or standard leagues still work — receivers just run a little rich.
+      </p>
+    </div>
+    <div class="modal-ft">
+      <button class="btn" id="setupCancel">Cancel</button>
+      <button class="btn primary" id="setupSave">Start drafting</button>
+    </div>
+  </div>
+</div>
+
+<!-- ======================== CONFIRM ======================= -->
+<!-- window.confirm() is not available to a sandboxed page, so it
+     silently returned false and "Start over" did nothing. Every
+     destructive step goes through this dialog instead. -->
+<div class="scrim" id="confirmScrim" hidden>
+  <div class="modal warn" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <div class="modal-hd"><h2 id="confirmTitle">Start over</h2></div>
+    <div class="modal-bd">
+      <p class="prose" id="confirmBody">This clears every pick.</p>
+    </div>
+    <div class="modal-ft">
+      <button class="btn" id="confirmCancel">Keep drafting</button>
+      <button class="btn primary" id="confirmOk">Clear the draft</button>
+    </div>
+  </div>
+</div>
+
+<!-- ========================= HELP ========================= -->
+<div class="scrim" id="helpScrim" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+    <div class="modal-hd"><h2 id="helpTitle">How to read this</h2></div>
+    <div class="modal-bd">
+      <dl class="dl">
+        <dt>Just tell me what to do</dt>
+        <dd>Look at <b>The Call</b>. It names one player. Take him. Everything else on this page is there to explain why, and you can ignore all of it.</dd>
+
+        <dt>Value</dt>
+        <dd>Season points above what a freely available player at the same position would give you — value over replacement. A running back worth +80 wins you eight more games' worth of margin than a waiver-wire back. It's the honest way to compare a quarterback to a tight end.</dd>
+
+        <dt>The two ranks</dt>
+        <dd>The number on the left is where he sits on the whole board. The number beside his position — <b>RB7</b>, <b>WR12</b> — is where he sits among his own. Both are read off the same single order, so they never disagree: if he's the board's 30th player and its 7th running back, six backs are ahead of him and that is the whole story.</dd>
+
+        <dt>Projected points</dt>
+        <dd>The position's own projection curve, laid onto the board's order — so like value, it only ever falls as you read down a position, and the 7th-best running back gets the 7th-best back's projection. It is the number the board ranked him on. There is only one set of numbers on this page: projection, floor, ceiling and value all describe the same slot, so they can never argue with each other or with the rank.</dd>
+
+        <dt>Floor and ceiling</dt>
+        <dd>His own range, not the slot's — a realistic bad season and a realistic good one for <b>him</b>, scaled to sit around the projection beside it. It is the one number on the page that isn't read off the board's order, and that's deliberate: the order ranks players by what they're expected to be worth, so the range is what's left to say — how sure that is. Two players of equal value can carry very different ranges. The wider one is the swing; the narrower one is the safe floor you build a starting lineup on.</dd>
+
+        <dt>Filtering</dt>
+        <dd>Position and team both <b>filter</b> — they hide rows, and never reorder the ones left. Whatever order you were reading is the order you keep. Team counts are of players still on the board, so a team empties out as the draft runs.</dd>
+
+        <dt>One order</dt>
+        <dd>The board has a single draft order. Filtering to a position hides the others; it never reshuffles anyone, and within a position the value column only ever falls as you read down. Across positions it doesn't, and that's deliberate — the draft order folds in what the room is actually doing, which sometimes puts a quarterback ahead of a more valuable receiver because he will not last. The other sorts answer different questions and say which.</dd>
+
+        <dt>Two players with the same value</dt>
+        <dd>That's the board and the market disagreeing about which of them comes first. When two sources you trust can't agree on an order, the order doesn't matter: they're one tier, and the question becomes timing rather than value.</dd>
+
+        <dt>Out and injured reserve</dt>
+        <dd>A man carrying one of those designations on draft day is not going to play a full season, so the board marks him down for the time he'll miss before it ranks him — and ranks him lower for it. His row says so and his detail panel explains it; the markdown is already inside his projection and value, not shown a second time beside them. <b>Questionable</b> moves nothing: it's a weekly label that usually resolves to "plays", and a fifth of this board carries one.</dd>
+
+        <dt>The note under a player</dt>
+        <dd>The one thing on this page the model did not write. Everything else — the projection, the value, the tiers, the timing — is computed and reproducible; the note is a sentence somebody typed, usually the fact that would change your mind about him: what he did last year, where he sits on a depth chart, who is throwing him the ball now. It is <b>not</b> in the ranking. Nothing in the note moved him up or down a single slot, so read it as a second opinion on the number, never as an explanation of it. Notes live in <b>data_cache/blurbs.md</b> and are edited there by hand.</dd>
+
+        <dt>Still there?</dt>
+        <dd>The chance a player is still on the board when your next pick comes around, given he's sitting there right now. Under 25% means take him now or lose him.</dd>
+
+        <dt>Cost of waiting</dt>
+        <dd>How much value each position bleeds between this pick and your next one. The position with the tallest bar is the one that will look worst if you wait. This is the one thing a plain ranked list can't tell you.</dd>
+
+        <dt>Tiers</dt>
+        <dd>Players you could reasonably take in any order. Filter to a position to see them. The line marked <b>cliff</b> is where the drop-off is steep — the last player above a cliff is worth reaching for; the first one below is worth waiting on.</dd>
+
+        <dt>Late and early</dt>
+        <dd>The gap, in picks, between where the model has a player and where real drafts actually take him. <b>40 picks late</b> means the room waits forty picks longer than the model would; <b>40 picks early</b> means it pays up. Neither is a command — it's the size of a disagreement, and the board has already split the difference.</dd>
+
+        <dt>Keyboard, if you like it fast</dt>
+        <dd><b>/</b> jumps to search · <b>Enter</b> marks the top match as taken by someone else · <b>Shift+Enter</b> drafts him to your team · <b>Ctrl/Cmd+Z</b> undoes.</dd>
+      </dl>
+    </div>
+    <div class="modal-ft"><button class="btn primary" id="helpClose">Back to the board</button></div>
+  </div>
+</div>
+
+<!-- ======================= CUSTOM ========================= -->
+<div class="scrim" id="customScrim" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="customTitle">
+    <div class="modal-hd"><h2 id="customTitle">Add a player</h2></div>
+    <div class="modal-bd">
+      <p class="prose">The model only projects quarterbacks, runners, receivers and tight ends — kickers and defenses aren't in it. Add them here so your roster stays complete.</p>
+      <div class="field">
+        <label for="cName">Name</label>
+        <input id="cName" type="text" placeholder="e.g. Ravens D/ST" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="cPos">Position</label>
+        <select id="cPos" class="sortsel" style="font-family:var(--f-ui)">
+          <option value="K">K — kicker</option>
+          <option value="DST">D/ST — team defense</option>
+          <option value="QB">QB</option><option value="RB">RB</option>
+          <option value="WR">WR</option><option value="TE">TE</option>
+        </select>
+      </div>
+    </div>
+    <div class="modal-ft">
+      <button class="btn" id="customCancel">Cancel</button>
+      <button class="btn primary" id="customSave">Add to my team</button>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,25 @@
+# output/ is generated, with one deliberate exception: the per-season scored
+# files are the INPUT to the pooled study, and rebuilding them from scratch
+# takes 15-25 minutes per season on the full play-by-play archive. They are
+# tracked so `ff-research` reproduces the headline result on a fresh clone.
+*
+!.gitignore
+!adp_vs_model_*_shared.csv
+!adp_vs_model_*_joined.csv
+
+# The 12-team board is kept as a REFERENCE, not as a draft board. Every number
+# in the README -- the six-season rho table, the +0.2423 coefficient, the 0.40
+# blend weight -- was measured at twelve teams, and research/adp_benchmark.py
+# pins BENCHMARK_TEAMS there for that reason. Keeping the 2026 board at that
+# size tracked means the comparison is reproducible from a fresh clone rather
+# than resting on someone still having it on disk.
+#
+# `ff-board --teams 12` regenerates it, and it cannot overwrite the canonical
+# board: an off-config size writes a _<N>tm suffix. See board.board_suffix.
+!draft_board_*tm.csv
+!draft_board_*tm_blended.csv
+
+# The war room payload (ff-payload) builds from the canonical 2026 board, so CI
+# needs it on a fresh clone. Regenerate with `ff-board`.
+!draft_board_2026.csv
+!draft_board_2026_blended.csv

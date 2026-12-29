@@ -1,0 +1,61 @@
+[build-system]
+# Specifies tools needed for project
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# Defines the project and its requirements
+name = "fantasy-football-draft-model"
+version = "1.0.0"
+description = "A projection model built into a fantasy football draft tool."
+requires-python = ">=3.11"
+dependencies = [
+    "pandas==2.2.2",
+    "numpy==1.26.4",
+    "scikit-learn==1.4.2",
+    "scipy==1.13.1",
+    "joblib==1.4.2",
+    "rich==13.7.1",
+]
+
+[project.optional-dependencies]
+# Optional package feature bundles
+survival = ["lifelines==0.28.0"]
+dev = ["pytest==8.2.0", "ruff==0.5.5"]
+
+[project.scripts]
+# Defines custom shortened commands for terminal
+ff-board    = "fantasy_football_draft_model.board:main"
+ff-draft    = "fantasy_football_draft_model.draft_cli:main"
+ff-build    = "fantasy_football_draft_model.build_artifacts:main"
+ff-research = "fantasy_football_draft_model.research.pipeline:main"
+ff-pooled   = "fantasy_football_draft_model.research.pooled:main"
+ff-benchmark = "fantasy_football_draft_model.research.adp_benchmark:main"
+ff-rebuild  = "fantasy_football_draft_model.research.rebuild_board:main"
+ff-payload  = "fantasy_football_draft_model.warroom.payload:main"
+ff-fixtures = "fantasy_football_draft_model.warroom.fixtures:main"
+ff-warroom  = "fantasy_football_draft_model.warroom.build:main"
+
+[tool.setuptools.packages.find]
+# Tells setuptools to look in src/ directory
+where = ["src"]
+
+[tool.pytest.ini_options]
+# Sets up tests via pytest
+testpaths = ["tests"]
+filterwarnings = ["ignore::FutureWarning"]
+
+[tool.ruff]
+# Sets up ruff linter
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+# E402 ignored because imports are intentionally deferred lower in code blocks to break circular dependencies
+# E741 ignored because variable corresponds to mathematical formulas
+# E731 ignored for simple one-line report formatters
+ignore = ["E402", "E741", "E731", "E701", "E702"]
+
+[tool.ruff.lint.per-file-ignores]
+# ignores rule F841 (local variable assigned but never used) in test files
+"tests/*" = ["F841"]

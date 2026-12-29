@@ -1,0 +1,20 @@
+# Core pipeline (project.py, run_pipeline.py, draft_cli.py).
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
+
+# Vectorized normal CDF/quantile calculations (ndtr, log_ndtr, ndtri).
+scipy==1.13.1          
+
+# Serializes and caches fitted model artifacts in artifacts.py to speed up execution
+joblib==1.4.2
+
+# Formats styled CLI output tables and status indicators for draft_cli
+rich==13.7.1
+
+# Optional:
+# durability_model.py uses a Weibull AFT survival model (falls back to bucket model).
+# lifelines==0.28.0
+
+# Tests
+pytest==8.2.0

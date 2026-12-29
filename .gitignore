@@ -1,0 +1,32 @@
+# Ignore python runtime bytecode directory caches, compiled python files, and temporary cache folders
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Ignore generated metadata folders, temporary compilation and build tools
+*.egg-info/
+build/
+dist/
+
+# Ignore local virtual environment folder and node.js dependencies
+.venv/
+node_modules/
+
+# Ignore bulk source data: ~1.2 GB of nflverse play-by-play and injury reports are re-downloadable by `ff-build`
+# Small market files are tracked, because the six-season training benchmark can't be reproduced without them
+data_cache/pbp_*
+data_cache/pbp_participation_*
+data_cache/injuries_*
+data_cache/stats_player_reg_*
+data_cache/players.csv
+data_cache/draft_picks.csv
+data_cache/derived/
+pfr_cache/
+
+# Ignore the one-time scripts that collected the offensive scheme data
+src/fantasy_football_draft_model/build_scheme_data.py
+src/fantasy_football_draft_model/pfr_scheme_scrape.py
+
+# Ignore final generated warroom
+warroom.html
+output/warroom_payload.json

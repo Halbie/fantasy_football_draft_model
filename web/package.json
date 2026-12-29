@@ -1,0 +1,10 @@
+{
+  "name": "warroom",
+  "private": true,
+  "type": "module",
+  "description": "The war room's view layer. Holds no model -- see draftview.js.",
+  "scripts": {
+    "test": "node test_parity.mjs && node test_consistency.mjs",
+    "test:browser": "node smoke.mjs"
+  }
+}

@@ -1,0 +1,894 @@
+team,season,scheme_family,confidence,source_url
+ARI,1999,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/crd/1999.htm
+ARI,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2000.htm
+ARI,2001,Spread,,
+ARI,2002,Spread,,
+ARI,2003,Air Coryell/West Coast hybrid,,
+ARI,2004,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2004.htm
+ARI,2005,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2005.htm
+ARI,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2006.htm
+ARI,2007,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2007.htm
+ARI,2008,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2008.htm
+ARI,2009,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2009.htm
+ARI,2010,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2010.htm
+ARI,2011,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2011.htm
+ARI,2012,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2012.htm
+ARI,2013,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2013.htm
+ARI,2014,Air Coryell,,
+ARI,2015,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2015.htm
+ARI,2016,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2016.htm
+ARI,2017,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2017.htm
+ARI,2018,Air Coryell/West Coast hybrid,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2018.htm
+ARI,2019,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2019.htm
+ARI,2020,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2020.htm
+ARI,2021,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2021.htm
+ARI,2022,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2022.htm
+ARI,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2023.htm
+ARI,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2024.htm
+ARI,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/crd/2025.htm
+ARI,2026,West Coast,,
+ATL,1999,Smashmouth,scraped_pfr,https://www.pro-football-reference.com/teams/atl/1999.htm
+ATL,2000,Smashmouth,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2000.htm
+ATL,2001,Smashmouth,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2001.htm
+ATL,2002,Smashmouth,,
+ATL,2003,Smashmouth,,
+ATL,2004,West Coast,,
+ATL,2005,West Coast,,
+ATL,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2006.htm
+ATL,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2007.htm
+ATL,2008,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2008.htm
+ATL,2009,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2009.htm
+ATL,2010,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2010.htm
+ATL,2011,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2011.htm
+ATL,2012,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2012.htm
+ATL,2013,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2013.htm
+ATL,2014,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2014.htm
+ATL,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2015.htm
+ATL,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2016.htm
+ATL,2017,West Coast,,
+ATL,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2018.htm
+ATL,2019,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2019.htm
+ATL,2020,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2020.htm
+ATL,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2021.htm
+ATL,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2022.htm
+ATL,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2023.htm
+ATL,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2024.htm
+ATL,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/atl/2025.htm
+ATL,2026,West Coast,,
+BAL,1999,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/1999.htm
+BAL,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2000.htm
+BAL,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2001.htm
+BAL,2002,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2002.htm
+BAL,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2003.htm
+BAL,2004,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2004.htm
+BAL,2005,West Coast,,
+BAL,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2006.htm
+BAL,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2007.htm
+BAL,2008,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2008.htm
+BAL,2009,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2009.htm
+BAL,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2010.htm
+BAL,2011,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2011.htm
+BAL,2012,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2012.htm
+BAL,2013,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2013.htm
+BAL,2014,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2014.htm
+BAL,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2015.htm
+BAL,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2016.htm
+BAL,2017,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2017.htm
+BAL,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2018.htm
+BAL,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2019.htm
+BAL,2020,Option,,
+BAL,2021,Option,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2021.htm
+BAL,2022,Option,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2022.htm
+BAL,2023,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2023.htm
+BAL,2024,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2024.htm
+BAL,2025,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/rav/2025.htm
+BAL,2026,Erhardt-Perkins,,
+BUF,1999,Smashmouth/Balanced hybrid,,
+BUF,2000,Smashmouth/Balanced hybrid,,
+BUF,2001,West Coast/Vertical hybrid,,
+BUF,2002,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2002.htm
+BUF,2003,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2003.htm
+BUF,2004,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2004.htm
+BUF,2005,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2005.htm
+BUF,2006,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2006.htm
+BUF,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2007.htm
+BUF,2008,West Coast,,
+BUF,2009,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2009.htm
+BUF,2010,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2010.htm
+BUF,2011,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2011.htm
+BUF,2012,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2012.htm
+BUF,2013,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2013.htm
+BUF,2014,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2014.htm
+BUF,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2015.htm
+BUF,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2016.htm
+BUF,2017,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2017.htm
+BUF,2018,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2018.htm
+BUF,2019,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2019.htm
+BUF,2020,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2020.htm
+BUF,2021,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2021.htm
+BUF,2022,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2022.htm
+BUF,2023,Erhardt-Perkins,,
+BUF,2024,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2024.htm
+BUF,2025,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/buf/2025.htm
+BUF,2026,Air Coryell,,
+CAR,1999,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/car/1999.htm
+CAR,2000,Erhardt-Perkins/Smashmouth hybrid,,
+CAR,2001,Erhardt-Perkins/Smashmouth hybrid,,
+CAR,2002,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/car/2002.htm
+CAR,2003,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/car/2003.htm
+CAR,2004,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/car/2004.htm
+CAR,2005,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/car/2005.htm
+CAR,2006,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/car/2006.htm
+CAR,2007,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/car/2007.htm
+CAR,2008,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/car/2008.htm
+CAR,2009,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/car/2009.htm
+CAR,2010,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/car/2010.htm
+CAR,2011,Air Coryell,,
+CAR,2012,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/car/2012.htm
+CAR,2013,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/car/2013.htm
+CAR,2014,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/car/2014.htm
+CAR,2015,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/car/2015.htm
+CAR,2016,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/car/2016.htm
+CAR,2017,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/car/2017.htm
+CAR,2018,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/car/2018.htm
+CAR,2019,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/car/2019.htm
+CAR,2020,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/car/2020.htm
+CAR,2021,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/car/2021.htm
+CAR,2022,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/car/2022.htm
+CAR,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/car/2023.htm
+CAR,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/car/2024.htm
+CAR,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/car/2025.htm
+CAR,2026,West Coast,,
+CHI,1999,Spread/Air Coryell hybrid,,
+CHI,2000,Spread/Air Coryell hybrid,,
+CHI,2001,West Coast/Balanced hybrid,,
+CHI,2002,West Coast/Balanced hybrid,,
+CHI,2003,West Coast/Balanced hybrid,,
+CHI,2004,Air Coryell/West Coast hybrid,,
+CHI,2005,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2005.htm
+CHI,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2006.htm
+CHI,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2007.htm
+CHI,2008,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2008.htm
+CHI,2009,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2009.htm
+CHI,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2010.htm
+CHI,2011,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2011.htm
+CHI,2012,Balanced,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2012.htm
+CHI,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2013.htm
+CHI,2014,West Coast,,
+CHI,2015,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2015.htm
+CHI,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2016.htm
+CHI,2017,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2017.htm
+CHI,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2018.htm
+CHI,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2019.htm
+CHI,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2020.htm
+CHI,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2021.htm
+CHI,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2022.htm
+CHI,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2023.htm
+CHI,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2024.htm
+CHI,2025,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/chi/2025.htm
+CHI,2026,Erhardt-Perkins,,
+CIN,1999,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/1999.htm
+CIN,2000,West Coast,,
+CIN,2001,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2001.htm
+CIN,2002,Air Coryell,,
+CIN,2003,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2003.htm
+CIN,2004,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2004.htm
+CIN,2005,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2005.htm
+CIN,2006,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2006.htm
+CIN,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2007.htm
+CIN,2008,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2008.htm
+CIN,2009,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2009.htm
+CIN,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2010.htm
+CIN,2011,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2011.htm
+CIN,2012,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2012.htm
+CIN,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2013.htm
+CIN,2014,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2014.htm
+CIN,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2015.htm
+CIN,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2016.htm
+CIN,2017,West Coast,,
+CIN,2018,Air Coryell/West Coast hybrid,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2018.htm
+CIN,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2019.htm
+CIN,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2020.htm
+CIN,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2021.htm
+CIN,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2022.htm
+CIN,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2023.htm
+CIN,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2024.htm
+CIN,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cin/2025.htm
+CIN,2026,West Coast,,
+CLE,1999,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/cle/1999.htm
+CLE,2000,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2000.htm
+CLE,2001,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2001.htm
+CLE,2002,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2002.htm
+CLE,2003,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2003.htm
+CLE,2004,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2004.htm
+CLE,2005,Erhardt-Perkins,,
+CLE,2006,Erhardt-Perkins,,
+CLE,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2007.htm
+CLE,2008,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2008.htm
+CLE,2009,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2009.htm
+CLE,2010,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2010.htm
+CLE,2011,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2011.htm
+CLE,2012,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2012.htm
+CLE,2013,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2013.htm
+CLE,2014,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2014.htm
+CLE,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2015.htm
+CLE,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2016.htm
+CLE,2017,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2017.htm
+CLE,2018,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2018.htm
+CLE,2019,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2019.htm
+CLE,2020,West Coast,,
+CLE,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2021.htm
+CLE,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2022.htm
+CLE,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2023.htm
+CLE,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2024.htm
+CLE,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/cle/2025.htm
+CLE,2026,Air Coryell,,
+DAL,1999,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/dal/1999.htm
+DAL,2000,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2000.htm
+DAL,2001,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2001.htm
+DAL,2002,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2002.htm
+DAL,2003,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2003.htm
+DAL,2004,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2004.htm
+DAL,2005,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2005.htm
+DAL,2006,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2006.htm
+DAL,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2007.htm
+DAL,2008,Air Coryell,,
+DAL,2009,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2009.htm
+DAL,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2010.htm
+DAL,2011,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2011.htm
+DAL,2012,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2012.htm
+DAL,2013,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2013.htm
+DAL,2014,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2014.htm
+DAL,2015,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2015.htm
+DAL,2016,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2016.htm
+DAL,2017,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2017.htm
+DAL,2018,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2018.htm
+DAL,2019,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2019.htm
+DAL,2020,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2020.htm
+DAL,2021,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2021.htm
+DAL,2022,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2022.htm
+DAL,2023,Air Coryell,,
+DAL,2024,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2024.htm
+DAL,2025,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/dal/2025.htm
+DAL,2026,Air Coryell,,
+DEN,1999,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/1999.htm
+DEN,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2000.htm
+DEN,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2001.htm
+DEN,2002,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2002.htm
+DEN,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2003.htm
+DEN,2004,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2004.htm
+DEN,2005,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2005.htm
+DEN,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2006.htm
+DEN,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2007.htm
+DEN,2008,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2008.htm
+DEN,2009,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/den/2009.htm
+DEN,2010,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/den/2010.htm
+DEN,2011,West Coast,,
+DEN,2012,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2012.htm
+DEN,2013,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/den/2013.htm
+DEN,2014,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/den/2014.htm
+DEN,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2015.htm
+DEN,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2016.htm
+DEN,2017,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/den/2017.htm
+DEN,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2018.htm
+DEN,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2019.htm
+DEN,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2020.htm
+DEN,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2021.htm
+DEN,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/den/2022.htm
+DEN,2023,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/den/2023.htm
+DEN,2024,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/den/2024.htm
+DEN,2025,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/den/2025.htm
+DEN,2026,Air Coryell,,
+DET,1999,West Coast/Smashmouth hybrid,,
+DET,2000,West Coast/Smashmouth hybrid,,
+DET,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/det/2001.htm
+DET,2002,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/det/2002.htm
+DET,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/det/2003.htm
+DET,2004,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/det/2004.htm
+DET,2005,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/det/2005.htm
+DET,2006,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/det/2006.htm
+DET,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/det/2007.htm
+DET,2008,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/det/2008.htm
+DET,2009,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/det/2009.htm
+DET,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/det/2010.htm
+DET,2011,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/det/2011.htm
+DET,2012,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/det/2012.htm
+DET,2013,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/det/2013.htm
+DET,2014,Air Coryell,,
+DET,2015,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/det/2015.htm
+DET,2016,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/det/2016.htm
+DET,2017,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/det/2017.htm
+DET,2018,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/det/2018.htm
+DET,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/det/2019.htm
+DET,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/det/2020.htm
+DET,2021,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/det/2021.htm
+DET,2022,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/det/2022.htm
+DET,2023,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/det/2023.htm
+DET,2024,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/det/2024.htm
+DET,2025,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/det/2025.htm
+DET,2026,West Coast,,
+GB,1999,West Coast,,
+GB,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2000.htm
+GB,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2001.htm
+GB,2002,West Coast,,
+GB,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2003.htm
+GB,2004,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2004.htm
+GB,2005,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2005.htm
+GB,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2006.htm
+GB,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2007.htm
+GB,2008,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2008.htm
+GB,2009,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2009.htm
+GB,2010,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2010.htm
+GB,2011,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2011.htm
+GB,2012,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2012.htm
+GB,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2013.htm
+GB,2014,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2014.htm
+GB,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2015.htm
+GB,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2016.htm
+GB,2017,West Coast,,
+GB,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2018.htm
+GB,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2019.htm
+GB,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2020.htm
+GB,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2021.htm
+GB,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2022.htm
+GB,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2023.htm
+GB,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2024.htm
+GB,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/gnb/2025.htm
+GB,2026,West Coast,,
+HOU,2002,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2002.htm
+HOU,2003,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2003.htm
+HOU,2004,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2004.htm
+HOU,2005,Erhardt-Perkins,,
+HOU,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2006.htm
+HOU,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2007.htm
+HOU,2008,West Coast,,
+HOU,2009,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2009.htm
+HOU,2010,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2010.htm
+HOU,2011,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2011.htm
+HOU,2012,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2012.htm
+HOU,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2013.htm
+HOU,2014,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2014.htm
+HOU,2015,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2015.htm
+HOU,2016,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2016.htm
+HOU,2017,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2017.htm
+HOU,2018,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2018.htm
+HOU,2019,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2019.htm
+HOU,2020,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2020.htm
+HOU,2021,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2021.htm
+HOU,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2022.htm
+HOU,2023,West Coast,,
+HOU,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2024.htm
+HOU,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/htx/2025.htm
+HOU,2026,West Coast,,
+IND,1999,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/1999.htm
+IND,2000,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2000.htm
+IND,2001,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2001.htm
+IND,2002,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2002.htm
+IND,2003,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2003.htm
+IND,2004,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2004.htm
+IND,2005,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2005.htm
+IND,2006,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2006.htm
+IND,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2007.htm
+IND,2008,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2008.htm
+IND,2009,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2009.htm
+IND,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2010.htm
+IND,2011,Air Coryell,,
+IND,2012,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2012.htm
+IND,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2013.htm
+IND,2014,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2014.htm
+IND,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2015.htm
+IND,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2016.htm
+IND,2017,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2017.htm
+IND,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2018.htm
+IND,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2019.htm
+IND,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2020.htm
+IND,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2021.htm
+IND,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2022.htm
+IND,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2023.htm
+IND,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2024.htm
+IND,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/clt/2025.htm
+IND,2026,West Coast,,
+JAX,1999,Erhardt-Perkins,,
+JAX,2000,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2000.htm
+JAX,2001,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2001.htm
+JAX,2002,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2002.htm
+JAX,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2003.htm
+JAX,2004,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2004.htm
+JAX,2005,Smashmouth,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2005.htm
+JAX,2006,Smashmouth,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2006.htm
+JAX,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2007.htm
+JAX,2008,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2008.htm
+JAX,2009,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2009.htm
+JAX,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2010.htm
+JAX,2011,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2011.htm
+JAX,2012,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2012.htm
+JAX,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2013.htm
+JAX,2014,West Coast,,
+JAX,2015,West Coast,,
+JAX,2016,West Coast,,
+JAX,2017,West Coast,,
+JAX,2018,Air Coryell,,
+JAX,2019,West Coast,,
+JAX,2020,West Coast,,
+JAX,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2021.htm
+JAX,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2022.htm
+JAX,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2023.htm
+JAX,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2024.htm
+JAX,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/jax/2025.htm
+JAX,2026,West Coast,,
+KC,1999,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/kan/1999.htm
+KC,2000,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2000.htm
+KC,2001,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2001.htm
+KC,2002,Air Coryell,,
+KC,2003,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2003.htm
+KC,2004,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2004.htm
+KC,2005,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2005.htm
+KC,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2006.htm
+KC,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2007.htm
+KC,2008,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2008.htm
+KC,2009,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2009.htm
+KC,2010,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2010.htm
+KC,2011,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2011.htm
+KC,2012,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2012.htm
+KC,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2013.htm
+KC,2014,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2014.htm
+KC,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2015.htm
+KC,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/kan/2016.htm
+KC,2017,West Coast,,
+KC,2018,West Coast,,
+KC,2019,West Coast,,
+KC,2020,West Coast,,
+KC,2021,West Coast,,
+KC,2022,West Coast,,
+KC,2023,West Coast,,
+KC,2024,West Coast,,
+KC,2025,West Coast,,
+KC,2026,Erhardt-Perkins,,
+LA,1999,Air Coryell,,
+LA,2000,Air Coryell,,
+LA,2001,Air Coryell,,
+LA,2002,Air Coryell,,
+LA,2003,Air Coryell,,
+LA,2004,Air Coryell,,
+LA,2005,Air Coryell,,
+LA,2006,Air Coryell,,
+LA,2007,Air Coryell,,
+LA,2008,Air Coryell,,
+LA,2009,West Coast,,
+LA,2010,West Coast,,
+LA,2011,Erhardt-Perkins,,
+LA,2012,Air Coryell,,
+LA,2013,Air Coryell,,
+LA,2014,Air Coryell,,
+LA,2015,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/ram/2015.htm
+LA,2016,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/ram/2016.htm
+LA,2017,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/ram/2017.htm
+LA,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/ram/2018.htm
+LA,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/ram/2019.htm
+LA,2020,West Coast,,
+LA,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/ram/2021.htm
+LA,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/ram/2022.htm
+LA,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/ram/2023.htm
+LA,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/ram/2024.htm
+LA,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/ram/2025.htm
+LA,2026,West Coast,,
+LAC,1999,West Coast/Spread hybrid,,
+LAC,2000,West Coast/Spread hybrid,,
+LAC,2001,Air Coryell/Vertical hybrid,,
+LAC,2002,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2002.htm
+LAC,2003,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2003.htm
+LAC,2004,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2004.htm
+LAC,2005,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2005.htm
+LAC,2006,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2006.htm
+LAC,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2007.htm
+LAC,2008,Air Coryell,,
+LAC,2009,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2009.htm
+LAC,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2010.htm
+LAC,2011,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2011.htm
+LAC,2012,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2012.htm
+LAC,2013,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2013.htm
+LAC,2014,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2014.htm
+LAC,2015,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2015.htm
+LAC,2016,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2016.htm
+LAC,2017,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2017.htm
+LAC,2018,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2018.htm
+LAC,2019,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2019.htm
+LAC,2020,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2020.htm
+LAC,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2021.htm
+LAC,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2022.htm
+LAC,2023,Air Coryell,,
+LAC,2024,West Coast,,
+LAC,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sdg/2025.htm
+LAC,2026,West Coast,,
+LV,1999,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rai/1999.htm
+LV,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rai/2000.htm
+LV,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rai/2001.htm
+LV,2002,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rai/2002.htm
+LV,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rai/2003.htm
+LV,2004,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/rai/2004.htm
+LV,2005,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/rai/2005.htm
+LV,2006,Vertical,scraped_pfr,https://www.pro-football-reference.com/teams/rai/2006.htm
+LV,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rai/2007.htm
+LV,2008,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rai/2008.htm
+LV,2009,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rai/2009.htm
+LV,2010,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/rai/2010.htm
+LV,2011,West Coast,,
+LV,2012,West Coast,,
+LV,2013,West Coast,,
+LV,2014,West Coast,,
+LV,2015,West Coast,,
+LV,2016,West Coast,,
+LV,2017,West Coast,,
+LV,2018,West Coast,,
+LV,2019,West Coast,,
+LV,2020,West Coast,,
+LV,2021,West Coast,,
+LV,2022,Erhardt-Perkins,,
+LV,2023,Erhardt-Perkins,,
+LV,2024,West Coast,,
+LV,2025,Spread,,
+LV,2026,West Coast,,
+MIA,1999,Smashmouth/Balanced hybrid,,
+MIA,2000,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2000.htm
+MIA,2001,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2001.htm
+MIA,2002,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2002.htm
+MIA,2003,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2003.htm
+MIA,2004,West Coast/Balanced hybrid,,
+MIA,2005,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2005.htm
+MIA,2006,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2006.htm
+MIA,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2007.htm
+MIA,2008,Smashmouth,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2008.htm
+MIA,2009,Smashmouth,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2009.htm
+MIA,2010,Smashmouth,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2010.htm
+MIA,2011,Smashmouth,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2011.htm
+MIA,2012,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2012.htm
+MIA,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2013.htm
+MIA,2014,Spread,,
+MIA,2015,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2015.htm
+MIA,2016,Spread/Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2016.htm
+MIA,2017,Spread/Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2017.htm
+MIA,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2018.htm
+MIA,2019,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2019.htm
+MIA,2020,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2020.htm
+MIA,2021,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2021.htm
+MIA,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2022.htm
+MIA,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2023.htm
+MIA,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2024.htm
+MIA,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/mia/2025.htm
+MIA,2026,West Coast,,
+MIN,1999,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/1999.htm
+MIN,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2000.htm
+MIN,2001,Balanced,scraped_pfr,https://www.pro-football-reference.com/teams/min/2001.htm
+MIN,2002,Balanced,,
+MIN,2003,Balanced,scraped_pfr,https://www.pro-football-reference.com/teams/min/2003.htm
+MIN,2004,Balanced,scraped_pfr,https://www.pro-football-reference.com/teams/min/2004.htm
+MIN,2005,Balanced,scraped_pfr,https://www.pro-football-reference.com/teams/min/2005.htm
+MIN,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2006.htm
+MIN,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2007.htm
+MIN,2008,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2008.htm
+MIN,2009,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2009.htm
+MIN,2010,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2010.htm
+MIN,2011,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2011.htm
+MIN,2012,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2012.htm
+MIN,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2013.htm
+MIN,2014,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/min/2014.htm
+MIN,2015,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/min/2015.htm
+MIN,2016,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/min/2016.htm
+MIN,2017,West Coast,,
+MIN,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2018.htm
+MIN,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2019.htm
+MIN,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2020.htm
+MIN,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2021.htm
+MIN,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2022.htm
+MIN,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2023.htm
+MIN,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2024.htm
+MIN,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/min/2025.htm
+MIN,2026,West Coast,,
+NE,1999,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nwe/1999.htm
+NE,2000,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nwe/2000.htm
+NE,2001,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nwe/2001.htm
+NE,2002,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nwe/2002.htm
+NE,2003,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nwe/2003.htm
+NE,2004,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nwe/2004.htm
+NE,2005,Erhardt-Perkins,,
+NE,2006,Erhardt-Perkins,,
+NE,2007,Erhardt-Perkins,,
+NE,2008,Erhardt-Perkins,,
+NE,2009,Erhardt-Perkins,,
+NE,2010,Erhardt-Perkins,,
+NE,2011,Spread,,
+NE,2012,Erhardt-Perkins,,
+NE,2013,Erhardt-Perkins,,
+NE,2014,Erhardt-Perkins,,
+NE,2015,Erhardt-Perkins,,
+NE,2016,Erhardt-Perkins,,
+NE,2017,Erhardt-Perkins,,
+NE,2018,Erhardt-Perkins,,
+NE,2019,Erhardt-Perkins,,
+NE,2020,Erhardt-Perkins,,
+NE,2021,Erhardt-Perkins,,
+NE,2022,Erhardt-Perkins,,
+NE,2023,Erhardt-Perkins,,
+NE,2024,West Coast,,
+NE,2025,Erhardt-Perkins,,
+NE,2026,Erhardt-Perkins,,
+NO,1999,Smashmouth,scraped_pfr,https://www.pro-football-reference.com/teams/nor/1999.htm
+NO,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2000.htm
+NO,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2001.htm
+NO,2002,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2002.htm
+NO,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2003.htm
+NO,2004,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2004.htm
+NO,2005,West Coast,,
+NO,2006,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2006.htm
+NO,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2007.htm
+NO,2008,Air Coryell,,
+NO,2009,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2009.htm
+NO,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2010.htm
+NO,2011,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2011.htm
+NO,2012,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2012.htm
+NO,2013,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2013.htm
+NO,2014,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2014.htm
+NO,2015,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2015.htm
+NO,2016,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2016.htm
+NO,2017,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2017.htm
+NO,2018,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2018.htm
+NO,2019,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2019.htm
+NO,2020,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2020.htm
+NO,2021,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2021.htm
+NO,2022,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2022.htm
+NO,2023,Air Coryell,,
+NO,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2024.htm
+NO,2025,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nor/2025.htm
+NO,2026,Air Coryell,,
+NYG,1999,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/1999.htm
+NYG,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2000.htm
+NYG,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2001.htm
+NYG,2002,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2002.htm
+NYG,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2003.htm
+NYG,2004,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2004.htm
+NYG,2005,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2005.htm
+NYG,2006,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2006.htm
+NYG,2007,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2007.htm
+NYG,2008,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2008.htm
+NYG,2009,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2009.htm
+NYG,2010,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2010.htm
+NYG,2011,Erhardt-Perkins,,
+NYG,2012,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2012.htm
+NYG,2013,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2013.htm
+NYG,2014,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2014.htm
+NYG,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2015.htm
+NYG,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2016.htm
+NYG,2017,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2017.htm
+NYG,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2018.htm
+NYG,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2019.htm
+NYG,2020,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2020.htm
+NYG,2021,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2021.htm
+NYG,2022,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2022.htm
+NYG,2023,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2023.htm
+NYG,2024,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2024.htm
+NYG,2025,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyg/2025.htm
+NYG,2026,West Coast,,
+NYJ,1999,Erhardt-Perkins,,
+NYJ,2000,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2000.htm
+NYJ,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2001.htm
+NYJ,2002,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2002.htm
+NYJ,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2003.htm
+NYJ,2004,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2004.htm
+NYJ,2005,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2005.htm
+NYJ,2006,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2006.htm
+NYJ,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2007.htm
+NYJ,2008,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2008.htm
+NYJ,2009,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2009.htm
+NYJ,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2010.htm
+NYJ,2011,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2011.htm
+NYJ,2012,Smashmouth,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2012.htm
+NYJ,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2013.htm
+NYJ,2014,West Coast,,
+NYJ,2015,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2015.htm
+NYJ,2016,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2016.htm
+NYJ,2017,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2017.htm
+NYJ,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2018.htm
+NYJ,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2019.htm
+NYJ,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2020.htm
+NYJ,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2021.htm
+NYJ,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2022.htm
+NYJ,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2023.htm
+NYJ,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2024.htm
+NYJ,2025,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/nyj/2025.htm
+NYJ,2026,West Coast,,
+PHI,1999,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/1999.htm
+PHI,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2000.htm
+PHI,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2001.htm
+PHI,2002,West Coast,,
+PHI,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2003.htm
+PHI,2004,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2004.htm
+PHI,2005,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2005.htm
+PHI,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2006.htm
+PHI,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2007.htm
+PHI,2008,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2008.htm
+PHI,2009,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2009.htm
+PHI,2010,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2010.htm
+PHI,2011,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2011.htm
+PHI,2012,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2012.htm
+PHI,2013,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2013.htm
+PHI,2014,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2014.htm
+PHI,2015,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2015.htm
+PHI,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2016.htm
+PHI,2017,West Coast,,
+PHI,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2018.htm
+PHI,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2019.htm
+PHI,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2020.htm
+PHI,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2021.htm
+PHI,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2022.htm
+PHI,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2023.htm
+PHI,2024,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2024.htm
+PHI,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/phi/2025.htm
+PHI,2026,West Coast,,
+PIT,1999,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/1999.htm
+PIT,2000,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2000.htm
+PIT,2001,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2001.htm
+PIT,2002,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2002.htm
+PIT,2003,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2003.htm
+PIT,2004,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2004.htm
+PIT,2005,Erhardt-Perkins,,
+PIT,2006,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2006.htm
+PIT,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2007.htm
+PIT,2008,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2008.htm
+PIT,2009,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2009.htm
+PIT,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2010.htm
+PIT,2011,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2011.htm
+PIT,2012,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2012.htm
+PIT,2013,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2013.htm
+PIT,2014,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2014.htm
+PIT,2015,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2015.htm
+PIT,2016,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2016.htm
+PIT,2017,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2017.htm
+PIT,2018,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2018.htm
+PIT,2019,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2019.htm
+PIT,2020,Erhardt-Perkins,,
+PIT,2021,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2021.htm
+PIT,2022,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2022.htm
+PIT,2023,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2023.htm
+PIT,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2024.htm
+PIT,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/pit/2025.htm
+PIT,2026,West Coast,,
+SEA,1999,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/1999.htm
+SEA,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2000.htm
+SEA,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2001.htm
+SEA,2002,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2002.htm
+SEA,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2003.htm
+SEA,2004,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2004.htm
+SEA,2005,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2005.htm
+SEA,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2006.htm
+SEA,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2007.htm
+SEA,2008,West Coast,,
+SEA,2009,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2009.htm
+SEA,2010,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2010.htm
+SEA,2011,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2011.htm
+SEA,2012,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2012.htm
+SEA,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2013.htm
+SEA,2014,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2014.htm
+SEA,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2015.htm
+SEA,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2016.htm
+SEA,2017,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2017.htm
+SEA,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2018.htm
+SEA,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2019.htm
+SEA,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2020.htm
+SEA,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2021.htm
+SEA,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2022.htm
+SEA,2023,West Coast,,
+SEA,2024,Spread,,
+SEA,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sea/2025.htm
+SEA,2026,West Coast,,
+SF,1999,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/1999.htm
+SF,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2000.htm
+SF,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2001.htm
+SF,2002,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2002.htm
+SF,2003,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2003.htm
+SF,2004,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2004.htm
+SF,2005,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2005.htm
+SF,2006,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2006.htm
+SF,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2007.htm
+SF,2008,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2008.htm
+SF,2009,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2009.htm
+SF,2010,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2010.htm
+SF,2011,West Coast,,
+SF,2012,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2012.htm
+SF,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2013.htm
+SF,2014,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2014.htm
+SF,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2015.htm
+SF,2016,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2016.htm
+SF,2017,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2017.htm
+SF,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2018.htm
+SF,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2019.htm
+SF,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2020.htm
+SF,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2021.htm
+SF,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2022.htm
+SF,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2023.htm
+SF,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2024.htm
+SF,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/sfo/2025.htm
+SF,2026,West Coast,,
+TB,1999,Erhardt-Perkins,,
+TB,2000,Balanced,,
+TB,2001,West Coast/Balanced hybrid,,
+TB,2002,West Coast,,
+TB,2003,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2003.htm
+TB,2004,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2004.htm
+TB,2005,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2005.htm
+TB,2006,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2006.htm
+TB,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2007.htm
+TB,2008,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2008.htm
+TB,2009,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2009.htm
+TB,2010,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2010.htm
+TB,2011,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2011.htm
+TB,2012,Balanced,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2012.htm
+TB,2013,Balanced,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2013.htm
+TB,2014,Spread,,
+TB,2015,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2015.htm
+TB,2016,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2016.htm
+TB,2017,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2017.htm
+TB,2018,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2018.htm
+TB,2019,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2019.htm
+TB,2020,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2020.htm
+TB,2021,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2021.htm
+TB,2022,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2022.htm
+TB,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2023.htm
+TB,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2024.htm
+TB,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/tam/2025.htm
+TB,2026,West Coast,,
+TEN,1999,Balanced,scraped_pfr,https://www.pro-football-reference.com/teams/oti/1999.htm
+TEN,2000,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2000.htm
+TEN,2001,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2001.htm
+TEN,2002,West Coast,,
+TEN,2003,West Coast,,
+TEN,2004,West Coast,,
+TEN,2005,West Coast,,
+TEN,2006,West Coast,,
+TEN,2007,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2007.htm
+TEN,2008,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2008.htm
+TEN,2009,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2009.htm
+TEN,2010,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2010.htm
+TEN,2011,Balanced,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2011.htm
+TEN,2012,Balanced,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2012.htm
+TEN,2013,Balanced,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2013.htm
+TEN,2014,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2014.htm
+TEN,2015,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2015.htm
+TEN,2016,Erhardt-Perkins,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2016.htm
+TEN,2017,Erhardt-Perkins,,
+TEN,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2018.htm
+TEN,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2019.htm
+TEN,2020,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2020.htm
+TEN,2021,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2021.htm
+TEN,2022,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2022.htm
+TEN,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2023.htm
+TEN,2024,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2024.htm
+TEN,2025,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/oti/2025.htm
+TEN,2026,Erhardt-Perkins,,
+WAS,1999,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/was/1999.htm
+WAS,2000,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/was/2000.htm
+WAS,2001,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/was/2001.htm
+WAS,2002,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/was/2002.htm
+WAS,2003,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/was/2003.htm
+WAS,2004,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/was/2004.htm
+WAS,2005,Air Coryell,,
+WAS,2006,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/was/2006.htm
+WAS,2007,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/was/2007.htm
+WAS,2008,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2008.htm
+WAS,2009,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2009.htm
+WAS,2010,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2010.htm
+WAS,2011,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2011.htm
+WAS,2012,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2012.htm
+WAS,2013,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2013.htm
+WAS,2014,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2014.htm
+WAS,2015,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2015.htm
+WAS,2016,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2016.htm
+WAS,2017,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2017.htm
+WAS,2018,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2018.htm
+WAS,2019,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2019.htm
+WAS,2020,Air Coryell,,
+WAS,2021,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/was/2021.htm
+WAS,2022,Air Coryell,scraped_pfr,https://www.pro-football-reference.com/teams/was/2022.htm
+WAS,2023,West Coast,scraped_pfr,https://www.pro-football-reference.com/teams/was/2023.htm
+WAS,2024,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/was/2024.htm
+WAS,2025,Spread,scraped_pfr,https://www.pro-football-reference.com/teams/was/2025.htm
+WAS,2026,Spread,,

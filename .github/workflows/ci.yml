@@ -1,0 +1,96 @@
+# Checks that the project still works
+# Runs three jobs, python tests, the research result, and the war room web page
+
+name: ci
+
+# Runs on all push and pull requests
+on:
+  push:
+  pull_request:
+
+jobs:
+
+  # Lint the code and run the unit tests
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      # Clone the repo and set up Python 3.11, the lowest version pyproject.toml supports
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      # Install the package plus dev tools (pytest, ruff, bs4 so the scraper tests can import)
+      - run: pip install -e ".[dev]"
+      - run: ruff check src tests
+      - run: python -m pytest -q
+
+  # Rerun the six-season study, fails if the board stops adding signal beyond ADP
+  result:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -e .
+
+      # Full pooled report from the scored seasons in output/, with fewer bootstraps to speed up
+      - run: ff-pooled --boot 500
+
+      # Check the headline numbers
+      - name: the board must add signal the market does not
+        run: |
+          python - <<'PY'
+          from fantasy_football_draft_model.research.pooled import load_seasons, incremental_regression
+          reg, r2 = incremental_regression(load_seasons())
+          t = float(reg.loc["board_rank", "t"])
+          print(f"board_rank t = {t:+.2f}   R2 {r2:.3f} -> {reg.attrs['r2']:.3f}")
+          # Board rank has to stay strongly significant after controlling for ADP (currently ~5.35)
+          assert t > 5.0, f"the six-season result moved: t = {t:+.2f}"
+          # Season dummies should be zero if the percentile ranks put every season on the same scale
+          d = [i for i in reg.index if i.startswith("d_")]
+          assert reg.loc[d, "coef"].abs().max() < 1e-3, "season dummies are not zero"
+          PY
+
+  # Build the war room and make sure the browser matches Python and holds no model
+  web:
+    runs-on: ubuntu-latest
+    steps:
+
+      # Python to build everything and Node to run the JS tests
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install -e .
+
+      # Build warroom_payload.json from the board CSVs
+      - name: build the payload
+        run: ff-payload
+
+      # Write answers for sample draft states to check JS against
+      - run: ff-fixtures
+
+      # draftview.js has to match Python's answers
+      - name: view layer against Python
+        run: node web/test_parity.mjs
+
+      # Values and tiers have to stay in order down the board
+      - name: board invariants
+        run: node web/test_consistency.mjs
+
+      # Put the HTML, JS, and payload together into warroom.html
+      - run: ff-warroom
+
+      # Click through the page in headless Chromium at desktop, tablet, and phone sizes
+      - name: run end to end in a real browser
+        run: |
+          npm --prefix web install --no-save playwright@1.49
+          npx --prefix web playwright install --with-deps chromium
+          node web/smoke.mjs

@@ -1,0 +1,649 @@
+<title>The War Room</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=IBM+Plex+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap">
+<style>
+/* ===================================================================
+   THE WAR ROOM — design tokens
+
+   Three rules hold this palette together, and every colour decision
+   below is an application of one of them:
+
+     1. NAVY IS STRUCTURE.  A single deep blue-black carries every
+        edge, every piece of type and the two reversed surfaces (the
+        scoreboard band and The Call). It is the page's only ink.
+     2. SILVER IS GROUND.   The neutrals are cooled toward blue-grey
+        rather than the usual warm-or-dead grey, so paper sits under
+        navy without going muddy.
+     3. RED MEANS NOW.      Exactly one accent, and it is a verb. It
+        marks the clock when it is yours, a tier about to close, a man
+        who will not last. Nothing decorative is ever red -- and it is
+        deliberately NOT the focus ring, which on a form field would
+        read as a validation error.
+
+   Everything else that would normally reach for colour — a market
+   gap either way, a warning — is expressed typographically instead,
+   because the four position hues have already spent the page's
+   colour budget and they are load-bearing.
+
+   POSITION HUES ARE FROZEN. They are one of only two four-slot sets
+   from the dataviz reference ramps that clear every all-pairs contrast
+   gate in BOTH modes. Do not substitute one without re-running
+   validate_palette.js --pairs all in light and dark.
+
+   Light is the bare :root; dark is redefined twice (OS query guarded
+   against an explicit light stamp, and the [data-theme] stamp) so the
+   viewer's toggle wins in both directions.
+   =================================================================== */
+:root {
+  color-scheme: light;
+
+  /* ground: cooled silver, mixed from the same blue as the ink */
+  --plane:      #e9ecf0;
+  --surface:    #f7f9fb;
+  --raised:     #ffffff;
+  --sunken:     #dee3e9;
+  --ink:        #0a1a2f;
+  --ink-2:      #46566b;
+  --ink-3:      #78889b;
+  --rule:       #d2d9e1;
+  --rule-soft:  #e3e8ed;
+
+  /* the reversed plane: the scoreboard band and The Call. Deliberately
+     the SAME object in both themes — a scoreboard does not invert. */
+  --band:       #0a1a2f;
+  --band-2:     #142942;
+  --band-ink:   #f3f6f9;
+  --band-ink-2: #93a6bc;
+  --band-rule:  rgba(255,255,255,.13);
+
+  --shadow:    0 1px 1px rgba(10,26,47,.05), 0 8px 20px -12px rgba(10,26,47,.20);
+  --shadow-lg: 0 2px 4px rgba(10,26,47,.10), 0 28px 56px -20px rgba(10,26,47,.36);
+
+  /* position identity — frozen, see header note */
+  --pos-QB: #2a78d6;
+  --pos-RB: #008300;
+  --pos-WR: #e87ba4;
+  --pos-TE: #eda100;
+  --pos-K:  #78889b;
+  --pos-DST:#78889b;
+
+  /* the one accent. red means NOW. */
+  --live:      #c8102e;
+  --live-ink:  #a80c26;
+  --live-wash: rgba(200,16,46,.09);
+
+  --mine-wash: rgba(10,26,47,.055);
+
+  /* Archivo carries a width axis, and the width contrast between an
+     expanded headline and a normal-width table cell is doing as much
+     hierarchy work here as the size ramp is. */
+  --f-ui:   "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --f-read: "Newsreader", Georgia, "Times New Roman", serif;
+  --f-num:  "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* squared, not the 8px-rounded-everything default */
+  --r-sm: 2px;
+  --r-md: 3px;
+  --r-lg: 4px;
+
+  --gut: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --plane:     #060b13;
+    --surface:   #0e1622;
+    --raised:    #16202e;
+    --sunken:    #0a121c;
+    --ink:       #eef2f7;
+    --ink-2:     #9fb0c2;
+    --ink-3:     #708196;
+    --rule:      #22303f;
+    --rule-soft: #18222e;
+    --band:      #0a1220;
+    --band-2:    #14212f;
+    --band-ink:  #f3f6f9;
+    --band-ink-2:#8698ad;
+    --band-rule: rgba(255,255,255,.10);
+    --shadow:    0 1px 2px rgba(0,0,0,.55), 0 8px 20px -12px rgba(0,0,0,.7);
+    --shadow-lg: 0 2px 6px rgba(0,0,0,.6), 0 28px 56px -20px rgba(0,0,0,.8);
+    --pos-QB: #3987e5;
+    --pos-RB: #008300;
+    --pos-WR: #d55181;
+    --pos-TE: #c98500;
+    --pos-K:  #708196;
+    --pos-DST:#708196;
+    --live:      #d81e3a;
+    --live-ink:  #ff7385;
+    --live-wash: rgba(216,30,58,.16);
+    --mine-wash: rgba(238,242,247,.055);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --plane:     #060b13;
+  --surface:   #0e1622;
+  --raised:    #16202e;
+  --sunken:    #0a121c;
+  --ink:       #eef2f7;
+  --ink-2:     #9fb0c2;
+  --ink-3:     #708196;
+  --rule:      #22303f;
+  --rule-soft: #18222e;
+  --band:      #0a1220;
+  --band-2:    #14212f;
+  --band-ink:  #f3f6f9;
+  --band-ink-2:#8698ad;
+  --band-rule: rgba(255,255,255,.10);
+  --shadow:    0 1px 2px rgba(0,0,0,.55), 0 8px 20px -12px rgba(0,0,0,.7);
+  --shadow-lg: 0 2px 6px rgba(0,0,0,.6), 0 28px 56px -20px rgba(0,0,0,.8);
+  --pos-QB: #3987e5;
+  --pos-RB: #008300;
+  --pos-WR: #d55181;
+  --pos-TE: #c98500;
+  --pos-K:  #708196;
+  --pos-DST:#708196;
+  --live:      #d81e3a;
+  --live-ink:  #ff7385;
+  --live-wash: rgba(216,30,58,.16);
+  --mine-wash: rgba(238,242,247,.055);
+}
+
+/* ===================================================================
+   Typographic primitives. Named once, applied by role — so a heading
+   is `.eyebrow` or `.masthead`, never a re-typed stack of six
+   declarations at each call site.
+   =================================================================== */
+.eyebrow {                       /* micro label, the page's smallest voice */
+  font-family: var(--f-ui);
+  font-size: 9.5px; font-weight: 700;
+  font-stretch: 112%; letter-spacing: .13em; text-transform: uppercase;
+  color: var(--ink-3);
+}
+.masthead {                      /* section titles */
+  font-family: var(--f-ui);
+  font-size: 11.5px; font-weight: 700;
+  font-stretch: 118%; letter-spacing: .15em; text-transform: uppercase;
+  color: var(--ink-2); margin: 0;
+}
+.headline {                      /* the one big thing on the page */
+  font-family: var(--f-ui);
+  font-weight: 800; font-stretch: 112%;
+  letter-spacing: -.005em; text-transform: uppercase; line-height: .94;
+}
+.prose {                         /* the model explaining itself */
+  font-family: var(--f-read);
+  font-size: 14.5px; line-height: 1.52; color: var(--ink-2);
+  max-width: 58ch; margin: 0;
+}
+.prose b, .prose strong { color: var(--ink); font-weight: 600; }
+.num { font-family: var(--f-num); font-variant-numeric: tabular-nums; }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  background: var(--plane);
+  color: var(--ink);
+  font-family: var(--f-ui);
+  font-size: 14.5px;
+  font-stretch: 100%;
+  line-height: 1.45;
+  -webkit-text-size-adjust: 100%;
+  overscroll-behavior-y: none;
+}
+button, input, select { font: inherit; font-family: var(--f-ui); color: inherit; }
+button { cursor: pointer; border: 0; background: none; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: var(--r-sm); }
+.band :focus-visible, .plinth :focus-visible, .tabs :focus-visible { outline-color: var(--band-ink); }
+
+/* ===================================================================
+   The scoreboard band. Reversed in both themes on purpose: it is a
+   fixture, and a fixture that inverts with the room stops reading as
+   one. The red rule on its leading edge is not decoration — it is
+   only there when the pick is hers.
+   =================================================================== */
+.band {
+  position: sticky; top: 0; z-index: 40;
+  background: var(--band);
+  color: var(--band-ink);
+  border-bottom: 1px solid var(--band-rule);
+}
+.band::before {
+  content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
+  background: var(--live);
+  transform: scaleY(0); transform-origin: top;
+  transition: transform .22s cubic-bezier(.2,.8,.2,1);
+}
+.band.is-live::before { transform: scaleY(1); }
+.band-in {
+  max-width: 1420px; margin: 0 auto;
+  display: flex; align-items: center; gap: 18px;
+  padding: 8px var(--gut) 9px;
+}
+.wordmark {
+  font-family: var(--f-ui);
+  font-weight: 800; font-stretch: 125%;
+  font-size: 21px; line-height: 1;
+  letter-spacing: .015em; text-transform: uppercase;
+  white-space: nowrap; flex: none; color: var(--band-ink);
+}
+.wordmark span { font-weight: 500; color: var(--band-ink-2); }
+
+.tk { display: flex; align-items: baseline; gap: 6px; }
+.tk .eyebrow { color: var(--band-ink-2); }
+.tk-val { font-family: var(--f-num); font-size: 14px; font-weight: 600; white-space: nowrap; }
+.tk-sep { width: 1px; align-self: stretch; background: var(--band-rule); flex: none; }
+.tk-spacer { flex: 1 1 auto; }
+
+.onclock {
+  display: flex; align-items: center; gap: 8px;
+  padding: 4px 10px 4px 9px; border-radius: 100px;
+  font-size: 11px; font-weight: 700; font-stretch: 112%;
+  letter-spacing: .07em; text-transform: uppercase;
+  background: rgba(255,255,255,.09); color: var(--band-ink-2); white-space: nowrap;
+}
+.onclock.is-mine { background: var(--live); color: #fff; }
+.onclock .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; flex: none; }
+.onclock.is-mine .dot { animation: pulse 1.5s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity:1; transform:scale(1); } 50% { opacity:.3; transform:scale(.7); } }
+
+/* The snake rail: one tick per upcoming pick, hers raised. Encodes how
+   long the wait actually is — the number the whole decision turns on. */
+.rail { display: flex; gap: 2px; align-items: flex-end; height: 20px; flex: none; }
+.rail i { width: 3px; height: var(--h, 8px); background: rgba(255,255,255,.16); display: block; }
+.rail i.past { background: rgba(255,255,255,.07); }
+.rail i.now  { background: var(--live); }
+.rail i.mine { background: var(--band-ink-2); }
+
+/* roster pips */
+.pips { display: flex; gap: 3px; flex: none; }
+.pip {
+  width: 25px; height: 19px; border-radius: var(--r-sm);
+  display: grid; place-items: center;
+  font-size: 8px; font-weight: 700; font-stretch: 100%; letter-spacing: .05em;
+  border: 1px solid var(--band-rule); color: var(--band-ink-2); background: transparent;
+}
+.pip.filled { border-color: transparent; color: #fff; background: var(--hue); }
+
+.icon-btn {
+  width: 30px; height: 30px; border-radius: var(--r-md);
+  display: grid; place-items: center; color: var(--band-ink-2);
+  border: 1px solid var(--band-rule); background: transparent;
+  transition: color .12s, border-color .12s;
+}
+.icon-btn:hover { color: var(--band-ink); border-color: var(--band-ink-2); }
+.icon-btn svg { width: 16px; height: 16px; }
+
+/* ===================================================================
+   Layout. Not two floating cards side by side — a wide main column and
+   a narrower rail hung off a single column rule, the way a broadsheet
+   sets a sidebar. The asymmetry is the point: one column is where you
+   read, the other is where you are told what to do.
+   =================================================================== */
+.shell { max-width: 1420px; margin: 0 auto; padding: 18px var(--gut) 96px; }
+.cols { display: grid; grid-template-columns: minmax(0,1fr) 360px; gap: 0; align-items: start; }
+.rail-pane { margin-left: 26px; padding-left: 26px; border-left: 1px solid var(--rule); }
+@media (max-width: 1080px) {
+  .cols { grid-template-columns: minmax(0,1fr); }
+  .rail-pane { margin-left: 0; padding-left: 0; border-left: 0; }
+}
+
+/* The board is the page's sheet of paper: one edge, no drop shadow,
+   no rounded-card float. */
+.sheet {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--ink);
+  border-radius: 0 0 var(--r-lg) var(--r-lg);
+}
+
+/* Supporting rail sections carry no box at all. Hierarchy by weight of
+   material, not by stacking three identical containers. */
+.sec { margin-top: 26px; }
+.sec:first-child { margin-top: 0; }
+.sec-hd {
+  display: flex; align-items: baseline; gap: 10px;
+  padding-bottom: 7px; margin-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+}
+.sec-hd .hint { font-size: 11px; color: var(--ink-3); margin-left: auto; text-align: right; font-family: var(--f-num); }
+
+/* ============================ toolbar ============================= */
+.toolbar {
+  display: flex; flex-wrap: wrap; gap: 7px;
+  padding: 10px 12px; border-bottom: 1px solid var(--rule-soft);
+}
+.search { position: relative; flex: 1 1 180px; min-width: 140px; }
+.search svg { position: absolute; left: 9px; top: 50%; transform: translateY(-50%); width: 14px; height: 14px; color: var(--ink-3); pointer-events: none; }
+.search input {
+  width: 100%; padding: 7px 10px 7px 29px;
+  background: var(--raised); border: 1px solid var(--rule); border-radius: var(--r-md);
+}
+.search input::placeholder { color: var(--ink-3); }
+.seg { display: flex; background: var(--sunken); border-radius: var(--r-md); padding: 2px; gap: 2px; }
+.seg button {
+  padding: 5px 9px; border-radius: var(--r-sm);
+  font-size: 11.5px; font-weight: 600; font-stretch: 106%; letter-spacing: .04em;
+  color: var(--ink-2); white-space: nowrap;
+}
+.seg button[aria-pressed="true"] { background: var(--raised); color: var(--ink); box-shadow: var(--shadow); }
+.seg button .cnt { font-family: var(--f-num); font-size: 10px; color: var(--ink-3); margin-left: 4px; }
+select.sortsel {
+  padding: 6px 8px; background: var(--raised); border: 1px solid var(--rule);
+  border-radius: var(--r-md); font-size: 12px; font-weight: 500; font-stretch: 94%;
+}
+
+/* ============================= board ============================== */
+.bhead, .row {
+  display: grid;
+  grid-template-columns: 30px 54px minmax(0,1fr) 50px 62px 48px;
+  gap: 9px; padding-left: 14px; padding-right: 14px;
+}
+.bhead {
+  align-items: end; padding-top: 8px; padding-bottom: 5px;
+  border-bottom: 1px solid var(--rule);
+  position: sticky; top: 47px; z-index: 20; background: var(--surface);
+}
+.bhead span:nth-child(n+4) { text-align: right; }
+
+.tier-hd {
+  display: flex; align-items: center; gap: 9px;
+  padding: 14px 14px 5px;
+  font-size: 9.5px; font-weight: 700; font-stretch: 112%;
+  letter-spacing: .13em; text-transform: uppercase; color: var(--ink-3);
+}
+.tier-hd::after { content: ""; flex: 1; height: 1px; background: var(--rule-soft); }
+.tier-hd.cliff { color: var(--live-ink); }
+.tier-hd.cliff::after { background: var(--live); opacity: .38; }
+
+.row {
+  align-items: center; width: 100%; text-align: left;
+  padding-top: 5px; padding-bottom: 5px; min-height: 44px;
+  border-top: 1px solid var(--rule-soft);
+  box-shadow: inset 2px 0 0 transparent;
+  transition: background .09s linear, box-shadow .12s cubic-bezier(.2,.8,.2,1);
+}
+.row:first-of-type { border-top: 0; }
+.row:hover { background: var(--raised); box-shadow: inset 2px 0 0 var(--rule); }
+.row[aria-expanded="true"] { background: var(--raised); box-shadow: inset 2px 0 0 var(--ink); }
+.row.gone { opacity: .34; }
+.row.gone .pname { text-decoration: line-through; text-decoration-thickness: 1px; }
+.row.mine { background: var(--mine-wash); }
+.row.mine:hover { box-shadow: inset 2px 0 0 var(--ink-3); }
+
+.rk { font-family: var(--f-num); font-size: 11.5px; color: var(--ink-3); text-align: right; }
+
+/* Position tag: the hue says WHICH position, the numeral says which one
+   OF them. They belong to the same fact, so they are one token. */
+.ptag { display: inline-flex; align-items: stretch; border-radius: var(--r-sm); overflow: hidden; }
+.ptag .chip { border-radius: 0; }
+.ptag .prk { display: grid; place-items: center; padding: 0 5px; background: var(--sunken); }
+.chip {
+  height: 19px; min-width: 25px; padding: 0 4px;
+  border-radius: var(--r-sm); display: grid; place-items: center;
+  font-size: 9px; font-weight: 700; font-stretch: 100%; letter-spacing: .04em;
+  color: #fff; background: var(--hue, var(--ink-3));
+}
+.prk { font-family: var(--f-num); font-size: 10.5px; font-weight: 500; color: var(--ink-2); }
+.row.gone .prk { color: var(--ink-3); }
+
+.pname { font-weight: 600; font-size: 14.5px; font-stretch: 100%; letter-spacing: -.006em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pmeta { font-size: 11px; font-stretch: 94%; color: var(--ink-3); display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.flag {
+  font-size: 8.5px; font-weight: 700; font-stretch: 106%; letter-spacing: .07em;
+  text-transform: uppercase; padding: 1px 4px; border-radius: var(--r-sm);
+}
+.flag.inj  { background: var(--live-wash); color: var(--live-ink); }
+.flag.q    { background: var(--sunken); color: var(--ink-2); }
+.flag.move { background: var(--sunken); color: var(--ink-2); }
+.cellnum { font-family: var(--f-num); font-size: 12.5px; text-align: right; font-variant-numeric: tabular-nums; }
+.cellnum.dim { color: var(--ink-2); }
+.cellnum s { color: var(--ink-3); text-decoration-thickness: 1px; opacity: .75; }
+
+/* Survival meter — neutral by design: hue means position, and red means
+   now. A probability under a quarter IS now, so it earns the red.
+   Block display is load-bearing: an inline span ignores height. */
+.meter { display: block; height: 2px; background: var(--sunken); overflow: hidden; margin-top: 4px; }
+.meter i { display: block; height: 2px; background: var(--ink-3); width: var(--w, 2%); }
+.meter.hot i { background: var(--live); }
+
+/* ---------------------------- detail ----------------------------- */
+.detail { padding: 2px 14px 14px; background: var(--raised); border-top: 1px solid var(--rule-soft); }
+.stats {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(94px,1fr));
+  gap: 1px; background: var(--rule-soft);
+  border: 1px solid var(--rule-soft); border-radius: var(--r-md);
+  overflow: hidden; margin: 10px 0;
+}
+.stat { background: var(--surface); padding: 8px 10px; }
+.stat dt { font-size: 9px; font-weight: 700; font-stretch: 112%; letter-spacing: .11em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 3px; }
+.stat dd { margin: 0; font-family: var(--f-num); font-size: 14.5px; font-weight: 500; }
+.stat dd .sub { font-family: var(--f-ui); font-size: 10.5px; font-stretch: 94%; color: var(--ink-3); font-weight: 400; }
+.stat dd s { color: var(--ink-3); font-size: 12px; }
+
+/* The market gap carries no hue. Colour on this page is spent on position
+   and on urgency; a disagreement is set in type, distinguished by FORM --
+   filled when the room is late, outlined when it is early. */
+.gapmark {
+  display: inline-block; font-family: var(--f-ui); font-size: 9.5px; font-weight: 700;
+  font-stretch: 118%; letter-spacing: .12em; text-transform: uppercase;
+  padding: 2px 6px; border-radius: var(--r-sm); margin-right: 4px;
+  vertical-align: 1.5px; white-space: nowrap;
+}
+.gapmark.late  { background: var(--ink); color: var(--surface); }
+.gapmark.early { color: var(--ink-2); box-shadow: inset 0 0 0 1px var(--ink-3); }
+
+.readout { margin: 0 0 11px; }
+
+/* The scouting note. Nothing new typographically -- the same `.prose` body and
+   the same `.eyebrow` label the rest of the page uses -- because this is a
+   different SOURCE of sentence, not a different kind of thing to look at. The
+   rule on the left is the whole distinction: everything to the right of it was
+   written by hand. */
+.blurb {
+  margin: 0 0 12px; padding: 1px 0 1px 11px;
+  border-left: 2px solid var(--rule);
+}
+.blurb .eyebrow { display: block; margin-bottom: 3px; }
+.blurb .prose { max-width: 56ch; }
+.acts { display: flex; gap: 7px; flex-wrap: wrap; }
+.acts.spaced { margin-top: 12px; }
+.btn {
+  padding: 8px 13px; border-radius: var(--r-md);
+  font-size: 12.5px; font-weight: 650; font-stretch: 106%; letter-spacing: .015em;
+  border: 1px solid var(--rule); background: var(--raised); color: var(--ink);
+  transition: border-color .12s, background .12s;
+}
+.btn:hover { border-color: var(--ink-3); }
+.btn.primary { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+.btn.primary:hover { background: var(--band-2); border-color: var(--band-2); }
+.btn.wide { flex: 1 1 auto; }
+.btn.sm { padding: 6px 9px; font-size: 11.5px; }
+.btn.danger { color: var(--live-ink); border-color: var(--rule); }
+.btn.danger:hover { border-color: var(--live); }
+.btn.on-band { background: transparent; border-color: rgba(255,255,255,.28); color: var(--band-ink); }
+.btn.on-band:hover { border-color: var(--band-ink); background: rgba(255,255,255,.06); }
+.btn.on-band.primary { background: var(--band-ink); color: var(--band); border-color: var(--band-ink); }
+.btn.on-band.primary:hover { background: #fff; }
+
+.board-foot { padding: 11px 14px; border-top: 1px solid var(--rule-soft); display: flex; gap: 7px; flex-wrap: wrap; }
+.footnote { font-family: var(--f-read); font-size: 12.5px; line-height: 1.5; color: var(--ink-3); padding: 16px 2px 0; max-width: 76ch; }
+.footnote b { color: var(--ink-2); font-weight: 600; }
+
+/* ===================================================================
+   THE CALL — the page's focal point, and the only object built like
+   this. It is a plinth, not a card: reversed, square, pulled up out of
+   the grid line so it breaks the rail's rhythm rather than joining it.
+   =================================================================== */
+.plinth {
+  background: var(--band); color: var(--band-ink);
+  border-radius: var(--r-lg);
+  margin-top: -6px;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+.plinth-hd {
+  display: flex; align-items: baseline; gap: 10px;
+  padding: 11px 16px 0;
+}
+.plinth-hd .masthead { color: var(--band-ink-2); }
+.plinth-hd .hint { font-family: var(--f-num); font-size: 10.5px; color: var(--band-ink-2); margin-left: auto; }
+.call { padding: 4px 16px 16px; }
+.call-eyebrow {
+  font-family: var(--f-ui); font-size: 9.5px; font-weight: 700;
+  font-stretch: 112%; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--live-ink); filter: brightness(1.35);
+}
+.call-name {
+  font-family: var(--f-ui); font-weight: 800; font-stretch: 112%;
+  font-size: clamp(28px, 3.1vw, 40px); line-height: .93;
+  letter-spacing: -.012em; text-transform: uppercase;
+  margin: 6px 0 4px; text-wrap: balance; color: var(--band-ink);
+}
+/* Motion marks the thing that CHANGED, and only that. When the
+   recommendation flips, the name flips; nothing else on the page
+   moves, and it never plays twice for the same name. */
+.call-name.flip { animation: flip .26s cubic-bezier(.2,.85,.25,1); }
+@keyframes flip {
+  from { opacity: 0; transform: translateY(-5px); clip-path: inset(0 0 55% 0); }
+  to   { opacity: 1; transform: none; clip-path: inset(0 0 0 0); }
+}
+.call-sub { font-size: 12px; font-stretch: 94%; letter-spacing: .03em; color: var(--band-ink-2); text-transform: uppercase; font-weight: 600; }
+.call-why {
+  font-family: var(--f-read); font-size: 14px; line-height: 1.5;
+  color: var(--band-ink-2); margin: 13px 0 0; max-width: 46ch;
+}
+.call-why b { color: var(--band-ink); font-weight: 600; }
+.alts { margin-top: 14px; border-top: 1px solid var(--band-rule); }
+.alt {
+  display: grid; grid-template-columns: 46px minmax(0,1fr) 54px;
+  gap: 8px; align-items: center; padding: 7px 0;
+  border-top: 1px solid var(--band-rule); font-size: 13px;
+}
+.alt:first-child { border-top: 0; }
+.alt .alt-name { font-weight: 550; font-stretch: 94%; color: var(--band-ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.alt .regret { font-family: var(--f-num); font-size: 11.5px; color: var(--band-ink-2); text-align: right; }
+.alt .regret.tie { color: var(--band-ink); font-weight: 600; }
+.alt .eyebrow { color: var(--band-ink-2); }
+.plinth .ptag .prk { background: rgba(255,255,255,.13); color: var(--band-ink); }
+.alt-head { border-top: 0; padding-bottom: 2px; }
+.alt-head .r { text-align: right; }
+
+/* ======================== cost of waiting ========================= */
+.wait-note { margin-bottom: 10px; font-size: 13.5px; }
+.waitrow { display: grid; grid-template-columns: 30px minmax(0,1fr) 40px; gap: 9px; align-items: center; margin-top: 9px; }
+.waitbar { height: 13px; background: var(--sunken); border-radius: var(--r-sm); overflow: hidden; }
+.waitbar i { display: block; height: 100%; width: var(--w, 2%); background: var(--hue, var(--ink-3)); }
+.waitval { font-family: var(--f-num); font-size: 12px; text-align: right; }
+.waitbest { font-size: 11px; font-stretch: 94%; color: var(--ink-3); margin: 2px 0 0 39px; }
+
+/* ============================= roster ============================= */
+.slots { display: grid; gap: 4px; }
+.slot {
+  display: grid; grid-template-columns: 40px minmax(0,1fr) auto;
+  gap: 9px; align-items: center; padding: 6px 9px;
+  border-radius: var(--r-md); background: var(--surface); border: 1px solid var(--rule-soft);
+}
+.slot.empty { border-style: dashed; background: transparent; }
+.slot-tag { font-size: 9px; font-weight: 700; font-stretch: 112%; letter-spacing: .07em; color: var(--ink-3); text-transform: uppercase; }
+.slot-tag.hued { color: var(--hue); }
+.slot-name { font-size: 13px; font-weight: 600; font-stretch: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.slot.empty .slot-name { color: var(--ink-3); font-weight: 400; font-family: var(--f-read); font-style: italic; }
+.slot-v { font-family: var(--f-num); font-size: 11.5px; color: var(--ink-3); }
+.total { display: flex; justify-content: space-between; align-items: baseline; padding: 11px 2px 0; margin-top: 10px; border-top: 1px solid var(--rule); }
+.total b { font-family: var(--f-num); font-size: 18px; font-weight: 600; }
+.roster-acts { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 12px; }
+.roster-hint { margin: 8px 2px 0; font-size: 13.5px; }
+
+/* ============================ mobile ============================== */
+.tabs { display: none; }
+@media (max-width: 1080px) {
+  .rail-pane { display: none; }
+  body.tab-call .board-pane, body.tab-roster .board-pane { display: none; }
+  body.tab-call .rail-pane, body.tab-roster .rail-pane { display: block; }
+  body.tab-call #rosterCard { display: none; }
+  body.tab-roster #callCard, body.tab-roster #waitCard { display: none; }
+  body.tab-roster #rosterCard { margin-top: 0; }
+  .tabs {
+    display: grid; grid-template-columns: repeat(3,1fr);
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 45;
+    background: var(--band); border-top: 1px solid var(--band-rule);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  .tabs button {
+    padding: 11px 4px 12px; font-size: 10.5px; font-weight: 700;
+    font-stretch: 112%; letter-spacing: .1em; text-transform: uppercase;
+    color: var(--band-ink-2);
+  }
+  .tabs button[aria-pressed="true"] { color: var(--band-ink); box-shadow: inset 0 2px 0 var(--live); }
+  .toast { left: 12px; right: 12px; bottom: 74px; justify-content: space-between; }
+  .band-in { flex-wrap: wrap; gap: 9px 14px; padding: 8px 12px; }
+  .hide-sm { display: none; }
+  .shell { padding: 14px 12px 96px; }
+  .plinth { margin-top: 0; }
+  .bhead, .row { grid-template-columns: 28px 50px minmax(0,1fr) 50px 46px; gap: 8px; padding-left: 12px; padding-right: 12px; }
+  .row .col-proj, .bhead .col-proj { display: none; }
+  .bhead { top: 75px; }
+}
+@media (max-width: 560px) {
+  /* "will he last" is the most decision-relevant column on a phone, so the
+     narrowest layout keeps it and spends the space on the name instead. */
+  .bhead, .row { grid-template-columns: 22px 44px minmax(0,1fr) 42px 40px; gap: 6px; }
+  .bhead { top: 101px; font-size: 8.5px; letter-spacing: .08em; }
+  .chip { min-width: 23px; padding: 0 3px; }
+  .ptag .prk { padding: 0 3px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+
+/* ============================= modal ============================== */
+.scrim { position: fixed; inset: 0; z-index: 60; background: rgba(6,11,19,.55); display: grid; place-items: center; padding: 16px; }
+.scrim[hidden] { display: none; }
+.modal {
+  background: var(--surface); border: 1px solid var(--rule);
+  border-top: 3px solid var(--ink);
+  border-radius: 0 0 var(--r-lg) var(--r-lg);
+  box-shadow: var(--shadow-lg); width: min(540px, 100%); max-height: 88vh; overflow: auto;
+}
+.modal.warn { border-top-color: var(--live); }
+.modal-hd { padding: 16px 18px 8px; }
+.modal-hd h2 {
+  margin: 0; font-family: var(--f-ui); font-weight: 800; font-stretch: 118%;
+  font-size: 23px; letter-spacing: -.005em; text-transform: uppercase; line-height: 1;
+}
+.modal-bd { padding: 4px 18px 18px; }
+.modal-bd .prose { margin-bottom: 16px; }
+.field { display: grid; gap: 5px; margin-bottom: 14px; }
+.field > label { font-size: 9.5px; font-weight: 700; font-stretch: 112%; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.field .note { font-size: 11.5px; font-stretch: 94%; color: var(--ink-3); }
+.field input[type=number], .field input[type=text], .field select {
+  padding: 8px 10px; background: var(--raised); border: 1px solid var(--rule); border-radius: var(--r-md);
+  font-family: var(--f-num); font-size: 13.5px;
+}
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.slotgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px,1fr)); gap: 8px; }
+.slotgrid .field { margin: 0; }
+.modal-ft { display: flex; gap: 8px; justify-content: flex-end; padding: 0 18px 18px; flex-wrap: wrap; }
+.dl { margin: 0; font-family: var(--f-read); font-size: 13.5px; line-height: 1.5; }
+.dl dt {
+  font-family: var(--f-ui); font-size: 10px; font-weight: 700; font-stretch: 118%;
+  letter-spacing: .13em; text-transform: uppercase; color: var(--ink); margin-top: 15px;
+}
+.dl dd { margin: 3px 0 0; color: var(--ink-2); max-width: 60ch; }
+.dl dd b { color: var(--ink); font-weight: 600; }
+
+.noresults { padding: 34px 18px; text-align: center; color: var(--ink-3); font-family: var(--f-read); font-size: 14px; }
+.toast {
+  position: fixed; right: 18px; bottom: 18px; z-index: 70;
+  background: var(--band); color: var(--band-ink); padding: 9px 15px; border-radius: var(--r-md);
+  font-size: 12.5px; font-weight: 600; box-shadow: var(--shadow-lg);
+  display: flex; align-items: center; gap: 14px;
+  border-left: 3px solid var(--live);
+}
+.toast[hidden] { display: none; }
+.toast button { color: inherit; text-decoration: underline; text-underline-offset: 2px; font-size: 12px; font-weight: 700; }
+</style>
