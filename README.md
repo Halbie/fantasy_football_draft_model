@@ -4,6 +4,8 @@ A fantasy football draft tool built on a projection model. It predicts each play
 
 ![The war room, the draft-day screen](web/shot-desktop-light.png)
 
+**[Open the war room](https://halbie.github.io/fantasy_football_draft_model/)**
+
 I built the model and then used Claude to build a web page for a smooth draft day user interface.
 
 ## The result
@@ -41,3 +43,7 @@ python -m pytest          # 324 tests
 ## Data
 
 Player stats, play-by-play, injury reports and draft history came from [nflverse](https://github.com/nflverse). The offensive scheme labels came from Pro Football Reference. ADP came from Fantasy Football Calculator (2020 to 2023), CBS (2024), DraftKings best-ball (2025) and ESPN (2026).
+
+## Copyright
+
+Copyright © 2026 Adin Halbfinger. All rights reserved. You're welcome to view the code and use it personally, but not to sell or republish it. See [LICENSE](LICENSE) for the details.
